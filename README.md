@@ -31,6 +31,6 @@ Then run all cells in order.
 
 ## Modules
 
-- **`black_scholes.py`** — Black-Scholes call/put pricing, Greeks, and implied volatility inversion.
+- **`black_scholes.py`** — Black-Scholes pricing and implied volatility inversion.
 - **`heston_functions.py`** — Heston model simulation via Euler-Maruyama, characteristic function pricing, and parameter calibration.
 - **`dupire.py`** — Dupire local volatility surface extraction from an implied volatility surface and Monte Carlo pricing under the local volatility model.
